@@ -1,89 +1,55 @@
-# Soomi Jang
+# Soomi (Chloe) Jang
 
-**Data Analytics & AI Professional** | Transforming Data into Actionable Insights
-
----
-
-## About
-
-I am an undergraduate researcher at Hongik University with an interest in data analytics and AI. Through research and project work, I am developing experience in data analysis, machine learning, and business intelligence. I enjoy exploring data and communicating findings clearly, and I continue to build my skills through hands-on work.
-
-**Areas of Focus:** Data Analysis | Statistical Analysis | Data Visualization | Machine Learning | Business Intelligence
-
----
+Undergraduate in Industrial & Data Engineering at Hongik University, Seoul.
+I am interested in how we check whether a model really works: evaluation design, baselines, and data leakage. I am now building toward research on evaluating and improving large language models.
 
 ## Experience
 
-### Undergraduate Researcher
-**Hongik University** | Apr 2025 - Present
+**Undergraduate Researcher, Hongik University** | Apr 2025 – Present
+- Review papers and public datasets on PPG biosignals
+- Design and verify bio-data analysis experiments
 
-Assist with research projects related to data-driven AI and analytics. Work with faculty and other researchers to explore practical applications of intelligent systems and contribute to ongoing research activities.
+**Data Analytics Intern, VGEN (energy IT)** | Jul – Aug 2026
+- Improved a web UI that helps non-analyst managers use forecasts in purchasing decisions
+- Proposed and carried out an evaluation of forecasting models against simple baselines
 
-### Data Analytics Internship
-**VGEN** | Jul 2026 - Aug 2026
+**Interdisciplinary Game Development Project, KAIST** | 2020
+- Contributed to gameplay design and implementation in a team
 
-Worked on data analytics tasks, including improving data pipelines and preparing dashboards and reports for business intelligence initiatives.
+**Government-Funded AI Service Project** | 2020
+- Collected data and defined domain terms for an AI service
 
-### National Project: Art Convergence AI Service Platform
-**Ministry of Land, Infrastructure and Transport** | Jun 2020 - Dec 2020
+## Selected Projects
 
-Participated in the development of the Art Convergence AI Service Platform. Contributed to analytics-related work and data-driven features for the platform.
+| Project | What it does |
+|---|---|
+| [ts_anomaly_app](https://github.com/soomi-chloe/ts_anomaly_app) | Time-series anomaly detection app, with a benchmark on public CNC milling sound data that tests lab-to-industry transfer and data leakage |
+| [BraTS 2023 tumor classification](https://github.com/biohealthv1-5/brats2023w.segmentation) | Three-person course project; I wrote the code and ran the experiments. Brain MRI tumor detection and segmentation in PyTorch (1,251 patients, patient-level split). The first classifier reached 94% accuracy, but Grad-CAM overlapped little with the tumors (mean IoU 0.14), so I compared patch-based, multi-task, and multi-modal models |
+| [Hongik campus RAG chatbot](https://github.com/2025-RAG-Project/hongik-campus-rag-chatbot) | Team project (team lead): a chatbot answering questions from university notices (LangChain, Chroma). I planned the project, set its direction, organized the background material, and built the crawler that collected notices, course information, and PDF attachments |
+| [timeseries_proj](https://github.com/soomi-chloe/timeseries_proj) | Forecasting app: preprocessing, ARIMA, Holt-Winters, and error analysis |
+| [spc_webapp](https://github.com/soomi-chloe/spc_webapp) | Process capability analysis and control charts |
 
-### National Project: Interdisciplinary Game Development
-**KAIST** | Jun 2020 - Aug 2020
+*I use AI coding assistants for much of the implementation. In the ts_anomaly_app benchmark, I chose the questions, data splits, and checks, and reviewed every result.*
 
-Participated in an interdisciplinary game development project, contributing to gameplay design and technical implementation as part of a collaborative team.
+## Publications & Patents
 
----
+- Co-inventor on 1 granted Korean patent
+- Co-author of 2 papers
 
-## Technical Expertise
+## Skills
 
-**Languages & Frameworks:** Python | R | Java | C++ | C#
+**Languages:** Python, R, SQL, Java, C++, C#
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C%2B%2B](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C%23](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white)
+**Tools:** PyTorch, TensorFlow, LangChain, Streamlit, Jupyter, MySQL, MariaDB, PostgreSQL
 
-**Databases & Analytics:** SQL | MySQL | MariaDB | PostgreSQL | Streamlit | Jupyter
+## Awards
 
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+- **Nov 2026** – Microbiome Data Curation Project Competition, Top Excellence Award (2nd place)
+- **Aug 2026** – MBN AI Innovation Hackathon, Excellence Award
+- **Jan 2026** – Hongik University, Student Recognition Award
+- **Nov 2025** – 4th Distribution Data Utilization Competition (Generative AI Solutions), Excellence Award
+- **Jul 2024** – Hongik University AI Society MATRIX Conference, Top Excellence Award (2nd place)
 
-**Currently Learning:** Statistical Analysis | Machine Learning | Data Pipeline Development | Dashboard Development | Business Intelligence
+## Contact
 
-![Statistical%20Analysis](https://img.shields.io/badge/Statistical%20Analysis-6A5ACD?style=for-the-badge)
-![Machine%20Learning](https://img.shields.io/badge/Machine%20Learning-8A2BE2?style=for-the-badge)
-![Data%20Pipeline](https://img.shields.io/badge/Data%20Pipeline-00BFA5?style=for-the-badge)
-![Dashboard](https://img.shields.io/badge/Dashboard-FF9800?style=for-the-badge)
-![Business%20Intelligence](https://img.shields.io/badge/Business%20Intelligence-4CAF50?style=for-the-badge)
-![AI](https://img.shields.io/badge/AI-%2300B0FF?style=for-the-badge)
-
----
-
-## Recognition
-
-**2026.11** — Microbiome Data Curation Project Competition | Top Excellence Award (2nd Place)
-
-**2026.08** — MBN AI Innovation Hackathon | Excellence Award
-
-**2026.01** — Hongik University | Student Recognition Award
-
-**2025.11** — 4th Distribution Data Utilization Competition (Generative AI Solutions) | Excellence Award 
-
-**2024.07** — Hongik University AI Society MATRIX Conference | Top Excellence Award (2nd Place)
-
----
-
-## Let's Connect
-
-**GitHub:** [soomi-chloe](https://github.com/soomi-chloe) | **Email:** chloe37@g.hongik.ac.kr
-
----
-
-*"Data tells stories. I help organizations understand and act on them."*
+chloe37@g.hongik.ac.kr
