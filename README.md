@@ -33,7 +33,6 @@ I am interested in how we check whether a model really works: evaluation design,
 
 ## Publications & Patents
 
-- Co-inventor on 1 granted Korean patent
 - Co-author of 2 papers
 
 ## Skills
