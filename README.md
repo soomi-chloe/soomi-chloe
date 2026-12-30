@@ -40,7 +40,7 @@ I am interested in how we check whether a model really works: evaluation design,
 
 **Languages:** Python, R, SQL, Java, C++, C#
 
-**Tools:** PyTorch, TensorFlow, LangChain, Streamlit, Jupyter, MySQL, MariaDB, PostgreSQL
+**Tools:** PyTorch, TensorFlow, Streamlit, Jupyter, MySQL, MariaDB, PostgreSQL
 
 ## Awards
 
